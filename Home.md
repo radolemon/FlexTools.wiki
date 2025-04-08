@@ -1,2 +1,2 @@
-**Welcome to the FlexTools wiki!**
+# **Welcome to the FlexTools wiki!**
 
